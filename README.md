@@ -1,4 +1,4 @@
-
+![Project Banner](banner.png)
 # Urban Grocers | API Test Automation
 
 ## Descripción
